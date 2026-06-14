@@ -1,0 +1,24 @@
+:host {
+  display: block;
+  --flash: 0;
+  background: var(--bgColor, #111111);
+  position: relative;
+}
+
+:host::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--flashColor, rgba(255,255,255,0.85));
+  opacity: var(--flash);
+  pointer-events: none;
+}
+
+#beat-count {
+  position: absolute;
+  bottom: 1rem;
+  right: 1.2rem;
+  color: rgba(255,255,255,0.4);
+  font-size: 0.75rem;
+  font-family: monospace;
+}

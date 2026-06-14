@@ -1,0 +1,22 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bgColor, #0d0d2e);
+  font-family: sans-serif;
+}
+
+#line {
+  color: var(--textColor, #ffffff);
+  font-size: var(--fontSize, 2.2rem);
+  font-weight: bold;
+  text-align: center;
+  padding: 1rem 2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  max-width: 90%;
+}
+
+#line.active {
+  opacity: 1;
+}

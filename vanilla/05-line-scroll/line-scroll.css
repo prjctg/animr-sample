@@ -1,0 +1,43 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  overflow: hidden;
+  background: var(--bgColor, #0d0d2e);
+  font-family: sans-serif;
+}
+
+.slot {
+  color: var(--textColor, #ffffff);
+  text-align: center;
+  padding: 0.3rem 1.5rem;
+  max-width: 90%;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.35s ease, transform 0.35s ease, font-size 0.35s ease;
+  font-size: 1.2rem;
+}
+
+.slot.prev {
+  opacity: 0.3;
+  transform: translateY(0);
+}
+
+.slot.curr {
+  opacity: 1;
+  transform: translateY(0);
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.slot.next {
+  opacity: 0.3;
+  transform: translateY(0);
+}
+
+.slot.exiting {
+  opacity: 0;
+  transform: translateY(-24px);
+}

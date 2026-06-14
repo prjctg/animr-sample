@@ -1,0 +1,29 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bgColor, #0d0d2e);
+  font-family: sans-serif;
+}
+
+#container {
+  max-width: 90%;
+  text-align: center;
+}
+
+.lyric-line {
+  font-size: 1.8rem;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.syl {
+  color: var(--baseColor, rgba(255,255,255,0.4));
+  transition: color 0.1s ease, text-shadow 0.1s ease;
+  display: inline-block;
+}
+
+.syl.active {
+  color: var(--activeColor, #FFD700);
+  text-shadow: 0 0 16px var(--activeColor, #FFD700);
+}
