@@ -37,5 +37,5 @@ ctx.restore();
 
 ## Further reading
 
-- [Karaoke two-layer SVG pattern](../../prjctg-ui/docs/anim-module-authoring.md#karaoke-two-layer-color-reveal) — same idea in SVG
-- [Pre-spawn with negative offset](../../prjctg-ui/docs/anim-module-authoring.md#pre-spawn-with-negative-offset)
+- Karaoke two-layer SVG pattern — same idea in SVG
+- [Pre-spawn with negative offset](https://prjctg.github.io/docs/developer/full-docs/event-based-system#options-for-lyric-and-note-events)

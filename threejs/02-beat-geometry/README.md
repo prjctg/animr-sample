@@ -33,4 +33,4 @@ G.on(G.TYPE.TICK, (time, delta) => {
 
 - [Three.js IcosahedronGeometry](https://threejs.org/docs/#api/en/geometries/IcosahedronGeometry)
 - [Three.js MeshStandardMaterial](https://threejs.org/docs/#api/en/materials/MeshStandardMaterial)
-- [BEAT / MEASURE event types](../../prjctg-ui/docs/anim-module-authoring.md#song-event-types)
+- [BEAT / MEASURE event types](https://prjctg.github.io/docs/developer/full-docs/event-based-system#music-structure-events)

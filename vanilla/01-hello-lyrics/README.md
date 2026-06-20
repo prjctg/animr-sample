@@ -31,5 +31,5 @@ G.off(G.TYPE.LINE, { channel: 0 }, () => {
 
 ## Further reading
 
-- [LINE / G.off patterns](../../prjctg-ui/docs/anim-module-authoring.md#event-driven-line-lifecycle-replaces-tick-scanning)
-- [G.toString reference](../../prjctg-ui/docs/anim-module-authoring.md#utility-methods)
+- [LINE / G.off patterns](https://prjctg.github.io/docs/developer/full-docs/event-based-system)
+- [G.toString reference](https://prjctg.github.io/docs/developer/full-docs/g-object-reference)

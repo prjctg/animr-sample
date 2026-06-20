@@ -28,5 +28,5 @@ G.on(G.TYPE.TICK, (time, delta) => {
 
 ## Further reading
 
-- [BEAT / MEASURE event types](../../prjctg-ui/docs/anim-module-authoring.md#song-event-types)
-- [TICK callback signature](../../prjctg-ui/docs/anim-module-authoring.md#system-event-types)
+- [BEAT / MEASURE event types](https://prjctg.github.io/docs/developer/full-docs/event-based-system#music-structure-events)
+- [TICK callback signature](https://prjctg.github.io/docs/developer/full-docs/event-based-system#playback-events)

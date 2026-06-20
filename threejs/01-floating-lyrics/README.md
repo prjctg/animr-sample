@@ -50,4 +50,4 @@ renderer.dispose();
 
 - [Three.js CanvasTexture](https://threejs.org/docs/#api/en/textures/CanvasTexture)
 - [Three.js WebGLRenderer.dispose](https://threejs.org/docs/#api/en/renderers/WebGLRenderer.dispose)
-- [stellar-nursery.yaml](../../../prjctg-ui/anims/stellar-nursery.yaml) — production Three.js example with particle system
+- Three.js production example with particle system

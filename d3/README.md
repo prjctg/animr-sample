@@ -31,4 +31,8 @@ import * as d3 from 'https://cdn.jsdelivr.net/npm/d3@7/+esm';
 
 ## Samples
 
-No working samples yet. See [_placeholder/README.md](_placeholder/README.md) for ideas.
+| Sample | Difficulty | What it shows |
+|--------|-----------|---------------|
+| [01-beat-bars](01-beat-bars/) | ★★ | Eight bars cycling through beats with D3 transitions |
+
+More ideas: [_placeholder/README.md](_placeholder/README.md)

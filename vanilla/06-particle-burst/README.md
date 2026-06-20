@@ -38,5 +38,5 @@ G.on(G.TYPE.SYL, { channel: 0 }, (syl) => {
 
 ## Further reading
 
-- [Seeded RNG for reproducible selections](../../prjctg-ui/docs/anim-module-authoring.md#seeded-rng-for-reproducible-selections)
-- [Wipe DOM state on seek/pause](../../prjctg-ui/docs/anim-module-authoring.md#wipe-dom-state-on-seekpause)
+- [Seeded RNG for reproducible selections](https://prjctg.github.io/docs/developer/full-docs/g-object-reference) (see `G.randGen`)
+- Wipe DOM state on seek/pause for correct playback position handling

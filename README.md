@@ -55,11 +55,16 @@ Each sample is a self-contained folder with a `.yaml` file you can upload direct
 | [01-floating-lyrics](threejs/01-floating-lyrics/) | ★★ | Canvas-texture text plane fading per LINE |
 | [02-beat-geometry](threejs/02-beat-geometry/) | ★★ | Icosahedron that pulses and recolors per BEAT/MEASURE |
 
+### [d3/](d3/) — [D3.js](https://d3js.org) via CDN
+
+| Sample | Difficulty | What it shows |
+|--------|-----------|---------------|
+| [01-beat-bars](d3/01-beat-bars/) | ★★ | Eight bars cycling through beats with D3 transitions |
+
 ### Coming soon (placeholders with contribution guides)
 
 | Category | Library | Status |
 |----------|---------|--------|
-| [d3/](d3/) | [D3.js](https://d3js.org) | Placeholder |
 | [gsap/](gsap/) | [GSAP](https://gsap.com) | Placeholder |
 | [p5js/](p5js/) | [p5.js](https://p5js.org) | Placeholder |
 | [animejs/](animejs/) | [anime.js](https://animejs.com) | Placeholder |
@@ -96,11 +101,11 @@ G.randGen(seed)      // seeded RNG — same seed = same sequence every seek
 G.currentTime()      // → current playback time in ms
 ```
 
-Full reference: [prjctg-ui/docs/anim-module-authoring.md](../prjctg-ui/docs/anim-module-authoring.md)
+Full reference: [prjctg-ui/docs/anim-module-authoring.md](https://prjctg.github.io/docs/developer/intro)
 
 ---
 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a new sample.  
-See [../animr-sample-guide.md](../animr-sample-guide.md) for the full project conventions reference.
+See the full project conventions reference in the animr-sample maintainer guide.

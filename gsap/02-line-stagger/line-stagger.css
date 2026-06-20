@@ -1,0 +1,24 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bgColor, #0d0d2e);
+  font-family: sans-serif;
+}
+
+#container {
+  text-align: center;
+  padding: 1rem 2rem;
+  max-width: 90%;
+}
+
+.lyric-line {
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1.6;
+  color: var(--textColor, #ffffff);
+}
+
+.word {
+  display: inline-block;
+}

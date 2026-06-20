@@ -39,6 +39,6 @@ G.on(G.TYPE.SYL, { channel: 0 }, (syl) => {
 
 ## Further reading
 
-- [lineId option for SYL/WORD filtering](../../prjctg-ui/docs/anim-module-authoring.md#key-options)
-- [prevSylLimit / prevSylRatio options](../../prjctg-ui/docs/anim-module-authoring.md#key-options)
-- [Build flat lookup maps during INIT](../../prjctg-ui/docs/anim-module-authoring.md#build-flat-lookup-maps-during-init-o1-at-event-time)
+- [lineId option for SYL/WORD filtering](https://prjctg.github.io/docs/developer/full-docs/event-based-system#options-for-lyric-and-note-events)
+- [prevSylLimit / prevSylRatio options](https://prjctg.github.io/docs/developer/full-docs/event-based-system#options-for-lyric-and-note-events)
+- Build flat lookup maps during INIT for O(1) lookup at event time

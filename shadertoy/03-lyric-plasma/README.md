@@ -36,5 +36,5 @@ col += iSyl * sylEnv * vec3(0.4, 0.35, 0.15) * v;
 
 ## Further reading
 
-- [cosmic-pulse.yaml](../../../prjctg-ui/anims/cosmic-pulse.yaml) — production reference: same technique with domain-warp noise
+- [animr-shadertoy](https://github.com/prjctg/animr-shadertoy) — production reference: same technique with domain-warp noise
 - [animr-shadertoy uniforms table](../README.md#animr-uniforms-automatically-injected)

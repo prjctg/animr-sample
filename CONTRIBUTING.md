@@ -34,7 +34,7 @@ README.md        # required — metadata + description
 
 ### 4. Write the module
 
-Follow the [G API authoring reference](../prjctg-ui/docs/anim-module-authoring.md).
+Follow the [G API authoring reference](https://prjctg.github.io/docs/developer/intro).
 
 Rules:
 - Register all `G.on` / `G.off` calls inside `default()` only.

@@ -30,5 +30,5 @@ createShader(G, shadowRoot, { canvas: 'glc', fragmentShader: FRAG }, config);
 ## Further reading
 
 - [animr-shadertoy uniforms reference](../README.md#animr-uniforms-automatically-injected)
-- [cosmic-pulse.yaml](../../../prjctg-ui/anims/cosmic-pulse.yaml) — production example using all uniforms
+- [animr-shadertoy](https://github.com/prjctg/animr-shadertoy) — production examples using all uniforms
 - [Shadertoy GLSL how-to](https://www.shadertoy.com/howto)

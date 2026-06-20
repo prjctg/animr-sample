@@ -29,4 +29,4 @@ col += iSyl * (1.0 - iSylProgress) * 0.5 / (0.01 + 12.0 * dot(uv, uv)) * ringCol
 ## Further reading
 
 - [`sylDecay` option and `iSyl` / `iSylProgress` semantics](../README.md#animr-uniforms-automatically-injected)
-- [cosmic-pulse.yaml — syllable starburst technique](../../../prjctg-ui/anims/cosmic-pulse.yaml)
+- [animr-shadertoy — syllable starburst technique](https://github.com/prjctg/animr-shadertoy)

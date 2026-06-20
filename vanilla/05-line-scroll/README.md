@@ -36,5 +36,5 @@ G.off(G.TYPE.LINE, { channel: 0 }, () => {
 
 ## Further reading
 
-- [G.wrap for long lines](../../prjctg-ui/docs/anim-module-authoring.md#utility-methods) — splits long text into balanced lines
-- [Event-driven line lifecycle](../../prjctg-ui/docs/anim-module-authoring.md#event-driven-line-lifecycle-replaces-tick-scanning)
+- [G.wrap for long lines](https://prjctg.github.io/docs/developer/full-docs/g-object-reference) — splits long text into balanced lines
+- [Event-driven line lifecycle](https://prjctg.github.io/docs/developer/full-docs/event-based-system)
